@@ -1,0 +1,108 @@
+{
+  "api_single_predict": {
+    "requests": 2000,
+    "p50_ms": 21.69,
+    "p95_ms": 32.72,
+    "p99_ms": 36.19,
+    "mean_ms": 23.68,
+    "max_ms": 96.85
+  },
+  "api_batch_predict": {
+    "p50_ms": 26.32,
+    "p95_ms": 32.8,
+    "p99_ms": 38.96,
+    "mean_ms": 27.53,
+    "max_ms": 98.34,
+    "records_per_request": 100,
+    "records_per_sec": 3632.5
+  },
+  "robustness": [
+    {
+      "case": "valid_baseline",
+      "http_status": 200,
+      "result": "p=0.720 mode=model warn=[]"
+    },
+    {
+      "case": "missing_optional_fields",
+      "http_status": 200,
+      "result": "p=0.711 mode=model warn=[]"
+    },
+    {
+      "case": "missing_required_field",
+      "http_status": 422,
+      "result": "rejected: [{'type': 'missing', 'loc': ['body', 'tenure'], 'msg': 'Fiel"
+    },
+    {
+      "case": "unseen_category",
+      "http_status": 200,
+      "result": "p=0.716 mode=model warn=[\"unseen category in PaymentMethod: ['Crypto wallet']\"]"
+    },
+    {
+      "case": "extreme_monthly_charge_999",
+      "http_status": 200,
+      "result": "p=0.720 mode=model warn=[]"
+    },
+    {
+      "case": "out_of_range_tenure_10000",
+      "http_status": 422,
+      "result": "rejected: [{'type': 'less_than_equal', 'loc': ['body', 'tenure'], 'msg"
+    },
+    {
+      "case": "negative_charge",
+      "http_status": 422,
+      "result": "rejected: [{'type': 'greater_than_equal', 'loc': ['body', 'MonthlyChar"
+    },
+    {
+      "case": "string_in_numeric_field",
+      "http_status": 422,
+      "result": "rejected: [{'type': 'float_parsing', 'loc': ['body', 'MonthlyCharges']"
+    },
+    {
+      "case": "null_total_charges",
+      "http_status": 200,
+      "result": "p=0.711 mode=model warn=[]"
+    },
+    {
+      "case": "unexpected_extra_field",
+      "http_status": 422,
+      "result": "rejected: [{'type': 'extra_forbidden', 'loc': ['body', 'foo'], 'msg': "
+    },
+    {
+      "case": "empty_payload",
+      "http_status": 422,
+      "result": "rejected: [{'type': 'missing', 'loc': ['body', 'customerID'], 'msg': '"
+    }
+  ],
+  "batch_cli_throughput": {
+    "1409_rows": {
+      "seconds_median": 0.0344,
+      "records_per_sec": 40973.0
+    },
+    "10000_rows": {
+      "seconds_median": 0.0814,
+      "records_per_sec": 122819.0
+    },
+    "50724_rows": {
+      "seconds_median": 0.3412,
+      "records_per_sec": 148653.0
+    }
+  },
+  "fallback_mode": {
+    "health": {
+      "status": "degraded",
+      "model_loaded": false,
+      "model_version": "fallback-only"
+    },
+    "predict": {
+      "customerID": "X-1",
+      "churn_probability": 0.75,
+      "churn_prediction": 1,
+      "threshold": 0.5,
+      "mode": "fallback_heuristic",
+      "model_version": "fallback-only",
+      "warnings": [
+        "served by heuristic fallback"
+      ]
+    }
+  }
+}

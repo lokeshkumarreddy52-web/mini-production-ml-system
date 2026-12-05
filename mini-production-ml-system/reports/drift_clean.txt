@@ -1,0 +1,23 @@
+         feature    psi  ks_pvalue status
+           score 0.0695   0.000021     ok
+    TotalCharges 0.0208   0.101848     ok
+  MonthlyCharges 0.0134   0.055864     ok
+          tenure 0.0110   0.252037     ok
+    OnlineBackup 0.0042        NaN     ok
+   MultipleLines 0.0025        NaN     ok
+PaperlessBilling 0.0023        NaN     ok
+ StreamingMovies 0.0019        NaN     ok
+   PaymentMethod 0.0018        NaN     ok
+          gender 0.0016        NaN     ok
+ InternetService 0.0016        NaN     ok
+DeviceProtection 0.0010        NaN     ok
+     StreamingTV 0.0010        NaN     ok
+     TechSupport 0.0009        NaN     ok
+         Partner 0.0008        NaN     ok
+  OnlineSecurity 0.0004        NaN     ok
+        Contract 0.0004        NaN     ok
+      Dependents 0.0002        NaN     ok
+    PhoneService 0.0002        NaN     ok
+   SeniorCitizen 0.0000   1.000000     ok
+
+ALERT features: 0 | score drift ALERT: False | RETRAIN TRIGGER: False

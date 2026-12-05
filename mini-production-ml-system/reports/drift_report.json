@@ -1,0 +1,126 @@
+{
+  "retrain_trigger": false,
+  "n_alert_features": 0,
+  "features": [
+    {
+      "feature": "score",
+      "psi": 0.0695,
+      "ks_pvalue": 2.1e-05,
+      "status": "ok"
+    },
+    {
+      "feature": "TotalCharges",
+      "psi": 0.0208,
+      "ks_pvalue": 0.101848,
+      "status": "ok"
+    },
+    {
+      "feature": "MonthlyCharges",
+      "psi": 0.0134,
+      "ks_pvalue": 0.055864,
+      "status": "ok"
+    },
+    {
+      "feature": "tenure",
+      "psi": 0.011,
+      "ks_pvalue": 0.252037,
+      "status": "ok"
+    },
+    {
+      "feature": "OnlineBackup",
+      "psi": 0.0042,
+      "ks_pvalue": NaN,
+      "status": "ok"
+    },
+    {
+      "feature": "MultipleLines",
+      "psi": 0.0025,
+      "ks_pvalue": NaN,
+      "status": "ok"
+    },
+    {
+      "feature": "PaperlessBilling",
+      "psi": 0.0023,
+      "ks_pvalue": NaN,
+      "status": "ok"
+    },
+    {
+      "feature": "StreamingMovies",
+      "psi": 0.0019,
+      "ks_pvalue": NaN,
+      "status": "ok"
+    },
+    {
+      "feature": "PaymentMethod",
+      "psi": 0.0018,
+      "ks_pvalue": NaN,
+      "status": "ok"
+    },
+    {
+      "feature": "gender",
+      "psi": 0.0016,
+      "ks_pvalue": NaN,
+      "status": "ok"
+    },
+    {
+      "feature": "InternetService",
+      "psi": 0.0016,
+      "ks_pvalue": NaN,
+      "status": "ok"
+    },
+    {
+      "feature": "DeviceProtection",
+      "psi": 0.001,
+      "ks_pvalue": NaN,
+      "status": "ok"
+    },
+    {
+      "feature": "StreamingTV",
+      "psi": 0.001,
+      "ks_pvalue": NaN,
+      "status": "ok"
+    },
+    {
+      "feature": "TechSupport",
+      "psi": 0.0009,
+      "ks_pvalue": NaN,
+      "status": "ok"
+    },
+    {
+      "feature": "Partner",
+      "psi": 0.0008,
+      "ks_pvalue": NaN,
+      "status": "ok"
+    },
+    {
+      "feature": "OnlineSecurity",
+      "psi": 0.0004,
+      "ks_pvalue": NaN,
+      "status": "ok"
+    },
+    {
+      "feature": "Contract",
+      "psi": 0.0004,
+      "ks_pvalue": NaN,
+      "status": "ok"
+    },
+    {
+      "feature": "Dependents",
+      "psi": 0.0002,
+      "ks_pvalue": NaN,
+      "status": "ok"
+    },
+    {
+      "feature": "PhoneService",
+      "psi": 0.0002,
+      "ks_pvalue": NaN,
+      "status": "ok"
+    },
+    {
+      "feature": "SeniorCitizen",
+      "psi": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "ok"
+    }
+  ]
+}
